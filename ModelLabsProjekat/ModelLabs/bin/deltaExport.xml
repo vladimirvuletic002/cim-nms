@@ -1,0 +1,263 @@
+﻿<delta id="0">
+  <operations>
+    <operation type="insert">
+      <ResourceDescriptions count="21">
+        <ResourceDescription>
+          <id gid="0x00000001ffffffff" type="REGULATINGCONTROL" />
+          <Properties>
+            <Property id="IDOBJ_MRID" value="RC1" />
+            <Property id="IDOBJ_NAME" value="RC1" />
+            <Property id="IDOBJ_ALIASNAME" value="RC1" />
+            <Property id="REGULATINGCONTROL_DISCRETE" value="1" />
+            <Property id="REGULATINGCONTROL_MODE" value="activePower" />
+            <Property id="REGULATINGCONTROL_MONITOREDPHASE" value="A" />
+            <Property id="REGULATINGCONTROL_TARGETRANGE" value="56.4" />
+            <Property id="REGULATINGCONTROL_TARGETVALUE" value="48.2" />
+          </Properties>
+        </ResourceDescription>
+        <ResourceDescription>
+          <id gid="0x00000001fffffffe" type="REGULATINGCONTROL" />
+          <Properties>
+            <Property id="IDOBJ_MRID" value="RC2" />
+            <Property id="IDOBJ_NAME" value="RC2" />
+            <Property id="IDOBJ_ALIASNAME" value="RC2" />
+            <Property id="REGULATINGCONTROL_DISCRETE" value="0" />
+            <Property id="REGULATINGCONTROL_MODE" value="reactivePower" />
+            <Property id="REGULATINGCONTROL_MONITOREDPHASE" value="B" />
+            <Property id="REGULATINGCONTROL_TARGETRANGE" value="98.2" />
+            <Property id="REGULATINGCONTROL_TARGETVALUE" value="48.5" />
+          </Properties>
+        </ResourceDescription>
+        <ResourceDescription>
+          <id gid="0x00000001fffffffd" type="REGULATINGCONTROL" />
+          <Properties>
+            <Property id="IDOBJ_MRID" value="RC3" />
+            <Property id="IDOBJ_NAME" value="RC3" />
+            <Property id="IDOBJ_ALIASNAME" value="RC3" />
+            <Property id="REGULATINGCONTROL_DISCRETE" value="0" />
+            <Property id="REGULATINGCONTROL_MODE" value="admittance" />
+            <Property id="REGULATINGCONTROL_MONITOREDPHASE" value="s1" />
+            <Property id="REGULATINGCONTROL_TARGETRANGE" value="76.2" />
+            <Property id="REGULATINGCONTROL_TARGETVALUE" value="32.5" />
+          </Properties>
+        </ResourceDescription>
+        <ResourceDescription>
+          <id gid="0x00000002ffffffff" type="DAYTYPE" />
+          <Properties>
+            <Property id="IDOBJ_MRID" value="DT1" />
+            <Property id="IDOBJ_NAME" value="DT1" />
+            <Property id="IDOBJ_ALIASNAME" value="DT1" />
+          </Properties>
+        </ResourceDescription>
+        <ResourceDescription>
+          <id gid="0x00000002fffffffe" type="DAYTYPE" />
+          <Properties>
+            <Property id="IDOBJ_MRID" value="DT2" />
+            <Property id="IDOBJ_NAME" value="DT2" />
+            <Property id="IDOBJ_ALIASNAME" value="DT2" />
+          </Properties>
+        </ResourceDescription>
+        <ResourceDescription>
+          <id gid="0x00000002fffffffd" type="DAYTYPE" />
+          <Properties>
+            <Property id="IDOBJ_MRID" value="DT3" />
+            <Property id="IDOBJ_NAME" value="DT3" />
+            <Property id="IDOBJ_ALIASNAME" value="DT3" />
+          </Properties>
+        </ResourceDescription>
+        <ResourceDescription>
+          <id gid="0x00000003ffffffff" type="TAPCHANGER" />
+          <Properties>
+            <Property id="IDOBJ_MRID" value="TC1" />
+            <Property id="IDOBJ_NAME" value="TC1" />
+            <Property id="IDOBJ_ALIASNAME" value="TC1" />
+          </Properties>
+        </ResourceDescription>
+        <ResourceDescription>
+          <id gid="0x00000003fffffffe" type="TAPCHANGER" />
+          <Properties>
+            <Property id="IDOBJ_MRID" value="TC2" />
+            <Property id="IDOBJ_NAME" value="TC2" />
+            <Property id="IDOBJ_ALIASNAME" value="TC2" />
+          </Properties>
+        </ResourceDescription>
+        <ResourceDescription>
+          <id gid="0x00000003fffffffd" type="TAPCHANGER" />
+          <Properties>
+            <Property id="IDOBJ_MRID" value="TC3" />
+            <Property id="IDOBJ_NAME" value="TC3" />
+            <Property id="IDOBJ_ALIASNAME" value="TC3" />
+          </Properties>
+        </ResourceDescription>
+        <ResourceDescription>
+          <id gid="0x00000004ffffffff" type="TAPSCHEDULE" />
+          <Properties>
+            <Property id="IDOBJ_MRID" value="TS1" />
+            <Property id="IDOBJ_NAME" value="TS1" />
+            <Property id="IDOBJ_ALIASNAME" value="TS1" />
+            <Property id="BASICINTERVALSCHEDULE_STARTTIME" value="639010467300000000" />
+            <Property id="BASICINTERVALSCHEDULE_VALUE1MULTIPLIER" value="m" />
+            <Property id="BASICINTERVALSCHEDULE_VALUE1UNIT" value="A" />
+            <Property id="BASICINTERVALSCHEDULE_VALUE2MULTIPLIER" value="k" />
+            <Property id="BASICINTERVALSCHEDULE_VALUE2UNIT" value="W" />
+            <Property id="SEASONDAYTYPESCHEDULE_DAYTYPE" value="0x00000002ffffffff" />
+            <Property id="TAPSCHEDULE_TAPCHANGER" value="0x00000003ffffffff" />
+          </Properties>
+        </ResourceDescription>
+        <ResourceDescription>
+          <id gid="0x00000004fffffffe" type="TAPSCHEDULE" />
+          <Properties>
+            <Property id="IDOBJ_MRID" value="TS2" />
+            <Property id="IDOBJ_NAME" value="TS2" />
+            <Property id="IDOBJ_ALIASNAME" value="TS2" />
+            <Property id="BASICINTERVALSCHEDULE_STARTTIME" value="639011331300000000" />
+            <Property id="BASICINTERVALSCHEDULE_VALUE1MULTIPLIER" value="k" />
+            <Property id="BASICINTERVALSCHEDULE_VALUE1UNIT" value="W" />
+            <Property id="BASICINTERVALSCHEDULE_VALUE2MULTIPLIER" value="m" />
+            <Property id="BASICINTERVALSCHEDULE_VALUE2UNIT" value="A" />
+            <Property id="SEASONDAYTYPESCHEDULE_DAYTYPE" value="0x00000002fffffffe" />
+            <Property id="TAPSCHEDULE_TAPCHANGER" value="0x00000003fffffffe" />
+          </Properties>
+        </ResourceDescription>
+        <ResourceDescription>
+          <id gid="0x00000004fffffffd" type="TAPSCHEDULE" />
+          <Properties>
+            <Property id="IDOBJ_MRID" value="TS3" />
+            <Property id="IDOBJ_NAME" value="TS3" />
+            <Property id="IDOBJ_ALIASNAME" value="TS3" />
+            <Property id="BASICINTERVALSCHEDULE_STARTTIME" value="639012195300000000" />
+            <Property id="BASICINTERVALSCHEDULE_VALUE1MULTIPLIER" value="M" />
+            <Property id="BASICINTERVALSCHEDULE_VALUE1UNIT" value="Wh" />
+            <Property id="BASICINTERVALSCHEDULE_VALUE2MULTIPLIER" value="c" />
+            <Property id="BASICINTERVALSCHEDULE_VALUE2UNIT" value="degC" />
+            <Property id="SEASONDAYTYPESCHEDULE_DAYTYPE" value="0x00000002fffffffd" />
+            <Property id="TAPSCHEDULE_TAPCHANGER" value="0x00000003fffffffd" />
+          </Properties>
+        </ResourceDescription>
+        <ResourceDescription>
+          <id gid="0x00000005ffffffff" type="REGULATIONSCHEDULE" />
+          <Properties>
+            <Property id="IDOBJ_MRID" value="RS1" />
+            <Property id="IDOBJ_NAME" value="RS1" />
+            <Property id="IDOBJ_ALIASNAME" value="RS1" />
+            <Property id="BASICINTERVALSCHEDULE_STARTTIME" value="639013059300000000" />
+            <Property id="BASICINTERVALSCHEDULE_VALUE1MULTIPLIER" value="k" />
+            <Property id="BASICINTERVALSCHEDULE_VALUE1UNIT" value="Hz" />
+            <Property id="BASICINTERVALSCHEDULE_VALUE2MULTIPLIER" value="micro" />
+            <Property id="BASICINTERVALSCHEDULE_VALUE2UNIT" value="J" />
+            <Property id="SEASONDAYTYPESCHEDULE_DAYTYPE" value="0x00000002ffffffff" />
+            <Property id="REGULATIONSCHEDULE_REGULATINGCONTROL" value="0x00000001ffffffff" />
+          </Properties>
+        </ResourceDescription>
+        <ResourceDescription>
+          <id gid="0x00000005fffffffe" type="REGULATIONSCHEDULE" />
+          <Properties>
+            <Property id="IDOBJ_MRID" value="RS2" />
+            <Property id="IDOBJ_NAME" value="RS2" />
+            <Property id="IDOBJ_ALIASNAME" value="RS2" />
+            <Property id="BASICINTERVALSCHEDULE_STARTTIME" value="639013923300000000" />
+            <Property id="BASICINTERVALSCHEDULE_VALUE1MULTIPLIER" value="M" />
+            <Property id="BASICINTERVALSCHEDULE_VALUE1UNIT" value="Hz" />
+            <Property id="BASICINTERVALSCHEDULE_VALUE2MULTIPLIER" value="none" />
+            <Property id="BASICINTERVALSCHEDULE_VALUE2UNIT" value="J" />
+            <Property id="SEASONDAYTYPESCHEDULE_DAYTYPE" value="0x00000002fffffffe" />
+            <Property id="REGULATIONSCHEDULE_REGULATINGCONTROL" value="0x00000001fffffffe" />
+          </Properties>
+        </ResourceDescription>
+        <ResourceDescription>
+          <id gid="0x00000005fffffffd" type="REGULATIONSCHEDULE" />
+          <Properties>
+            <Property id="IDOBJ_MRID" value="RS3" />
+            <Property id="IDOBJ_NAME" value="RS3" />
+            <Property id="IDOBJ_ALIASNAME" value="RS3" />
+            <Property id="BASICINTERVALSCHEDULE_STARTTIME" value="639013995150000000" />
+            <Property id="BASICINTERVALSCHEDULE_VALUE1MULTIPLIER" value="none" />
+            <Property id="BASICINTERVALSCHEDULE_VALUE1UNIT" value="Hz" />
+            <Property id="BASICINTERVALSCHEDULE_VALUE2MULTIPLIER" value="k" />
+            <Property id="BASICINTERVALSCHEDULE_VALUE2UNIT" value="J" />
+            <Property id="SEASONDAYTYPESCHEDULE_DAYTYPE" value="0x00000002fffffffd" />
+            <Property id="REGULATIONSCHEDULE_REGULATINGCONTROL" value="0x00000001fffffffd" />
+          </Properties>
+        </ResourceDescription>
+        <ResourceDescription>
+          <id gid="0x00000006ffffffff" type="SWITCH" />
+          <Properties>
+            <Property id="IDOBJ_MRID" value="SW1" />
+            <Property id="IDOBJ_NAME" value="SW1" />
+            <Property id="IDOBJ_ALIASNAME" value="SW1" />
+            <Property id="EQUIPMENT_AGGREGATE" value="1" />
+            <Property id="EQUIPMENT_NORMALLYINSERVICE" value="0" />
+            <Property id="SWITCH_NORMALLOPEN" value="0" />
+            <Property id="SWITCH_RETAINED" value="1" />
+            <Property id="SWITCH_SWITCHONCOUNT" value="1" />
+            <Property id="SWITCH_SWITCHONDATE" value="639010944000000000" />
+          </Properties>
+        </ResourceDescription>
+        <ResourceDescription>
+          <id gid="0x00000006fffffffe" type="SWITCH" />
+          <Properties>
+            <Property id="IDOBJ_MRID" value="SW2" />
+            <Property id="IDOBJ_NAME" value="SW2" />
+            <Property id="IDOBJ_ALIASNAME" value="SW2" />
+            <Property id="EQUIPMENT_AGGREGATE" value="1" />
+            <Property id="EQUIPMENT_NORMALLYINSERVICE" value="0" />
+            <Property id="SWITCH_NORMALLOPEN" value="0" />
+            <Property id="SWITCH_RETAINED" value="1" />
+            <Property id="SWITCH_SWITCHONCOUNT" value="2" />
+            <Property id="SWITCH_SWITCHONDATE" value="639011808000000000" />
+          </Properties>
+        </ResourceDescription>
+        <ResourceDescription>
+          <id gid="0x00000006fffffffd" type="SWITCH" />
+          <Properties>
+            <Property id="IDOBJ_MRID" value="SW3" />
+            <Property id="IDOBJ_NAME" value="SW3" />
+            <Property id="IDOBJ_ALIASNAME" value="SW3" />
+            <Property id="EQUIPMENT_AGGREGATE" value="1" />
+            <Property id="EQUIPMENT_NORMALLYINSERVICE" value="0" />
+            <Property id="SWITCH_NORMALLOPEN" value="1" />
+            <Property id="SWITCH_RETAINED" value="0" />
+            <Property id="SWITCH_SWITCHONCOUNT" value="1" />
+            <Property id="SWITCH_SWITCHONDATE" value="639012672000000000" />
+          </Properties>
+        </ResourceDescription>
+        <ResourceDescription>
+          <id gid="0x00000007ffffffff" type="REGULARTIMEPOINT" />
+          <Properties>
+            <Property id="IDOBJ_MRID" value="RTP1" />
+            <Property id="IDOBJ_NAME" value="RTP1" />
+            <Property id="IDOBJ_ALIASNAME" value="RTP1" />
+            <Property id="REGULARTIMEPOINT_SEQUENCENUMBER" value="12" />
+            <Property id="REGULARTIMEPOINT_VALUE1" value="12.2" />
+            <Property id="REGULARTIMEPOINT_VALUE2" value="14.2" />
+            <Property id="REGULARTIMEPOINT_REGULARINTERVALSCHEDULE" value="0x00000005ffffffff" />
+          </Properties>
+        </ResourceDescription>
+        <ResourceDescription>
+          <id gid="0x00000007fffffffe" type="REGULARTIMEPOINT" />
+          <Properties>
+            <Property id="IDOBJ_MRID" value="RTP2" />
+            <Property id="IDOBJ_NAME" value="RTP2" />
+            <Property id="IDOBJ_ALIASNAME" value="RTP2" />
+            <Property id="REGULARTIMEPOINT_SEQUENCENUMBER" value="8" />
+            <Property id="REGULARTIMEPOINT_VALUE1" value="8.9" />
+            <Property id="REGULARTIMEPOINT_VALUE2" value="9.8" />
+            <Property id="REGULARTIMEPOINT_REGULARINTERVALSCHEDULE" value="0x00000005fffffffe" />
+          </Properties>
+        </ResourceDescription>
+        <ResourceDescription>
+          <id gid="0x00000007fffffffd" type="REGULARTIMEPOINT" />
+          <Properties>
+            <Property id="IDOBJ_MRID" value="RTP3" />
+            <Property id="IDOBJ_NAME" value="RTP3" />
+            <Property id="IDOBJ_ALIASNAME" value="RTP3" />
+            <Property id="REGULARTIMEPOINT_SEQUENCENUMBER" value="22" />
+            <Property id="REGULARTIMEPOINT_VALUE1" value="24.4" />
+            <Property id="REGULARTIMEPOINT_VALUE2" value="22.2" />
+            <Property id="REGULARTIMEPOINT_REGULARINTERVALSCHEDULE" value="0x00000005fffffffd" />
+          </Properties>
+        </ResourceDescription>
+      </ResourceDescriptions>
+    </operation>
+  </operations>
+</delta>

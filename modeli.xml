@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF	xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+	xmlns:cim="http://iec.ch/TC57/2010/CIM-schema-cim15#"
+	xmlns:ftn="http://www.ftnydro.com/CIM15/2010/extension#">
+
+    <!--REGULATING CONTROL-->
+    <cim:RegulatingControl rdf:ID="RC1">
+		<cim:RegulatingControl.discrete>True</cim:RegulatingControl.discrete>
+		<cim:RegulatingControl.mode>activePower</cim:RegulatingControl.mode>
+		<cim:RegulatingControl.monitoredPhase>A</cim:RegulatingControl.monitoredPhase>
+		<cim:RegulatingControl.targetRange>56.4</cim:RegulatingControl.targetRange>
+		<cim:RegulatingControl.targetValue>48.2</cim:RegulatingControl.targetValue>
+		<cim:IdentifiedObject.aliasName>RC1</cim:IdentifiedObject.aliasName>
+		<cim:IdentifiedObject.mRID>RC1</cim:IdentifiedObject.mRID>
+		<cim:IdentifiedObject.name>RC1</cim:IdentifiedObject.name>
+	</cim:RegulatingControl>
+
+    <cim:RegulatingControl rdf:ID="RC2">
+		<cim:RegulatingControl.discrete>False</cim:RegulatingControl.discrete>
+		<cim:RegulatingControl.mode>reactivePower</cim:RegulatingControl.mode>
+		<cim:RegulatingControl.monitoredPhase>B</cim:RegulatingControl.monitoredPhase>
+		<cim:RegulatingControl.targetRange>98.2</cim:RegulatingControl.targetRange>
+		<cim:RegulatingControl.targetValue>48.5</cim:RegulatingControl.targetValue>
+		<cim:IdentifiedObject.aliasName>RC2</cim:IdentifiedObject.aliasName>
+		<cim:IdentifiedObject.mRID>RC2</cim:IdentifiedObject.mRID>
+		<cim:IdentifiedObject.name>RC2</cim:IdentifiedObject.name>
+	</cim:RegulatingControl>
+
+    <cim:RegulatingControl rdf:ID="RC3">
+		<cim:RegulatingControl.discrete>False</cim:RegulatingControl.discrete>
+		<cim:RegulatingControl.mode>admittance</cim:RegulatingControl.mode>
+		<cim:RegulatingControl.monitoredPhase>s1</cim:RegulatingControl.monitoredPhase>
+		<cim:RegulatingControl.targetRange>76.2</cim:RegulatingControl.targetRange>
+		<cim:RegulatingControl.targetValue>32.5</cim:RegulatingControl.targetValue>
+		<cim:IdentifiedObject.aliasName>RC3</cim:IdentifiedObject.aliasName>
+		<cim:IdentifiedObject.mRID>RC3</cim:IdentifiedObject.mRID>
+		<cim:IdentifiedObject.name>RC3</cim:IdentifiedObject.name>
+	</cim:RegulatingControl>
+
+    <!--DAY TYPE-->
+    <cim:DayType rdf:ID="DT1">
+		<cim:IdentifiedObject.aliasName>DT1</cim:IdentifiedObject.aliasName>
+		<cim:IdentifiedObject.mRID>DT1</cim:IdentifiedObject.mRID>
+		<cim:IdentifiedObject.name>DT1</cim:IdentifiedObject.name>
+	</cim:DayType>
+
+    <cim:DayType rdf:ID="DT2">
+		<cim:IdentifiedObject.aliasName>DT2</cim:IdentifiedObject.aliasName>
+		<cim:IdentifiedObject.mRID>DT2</cim:IdentifiedObject.mRID>
+		<cim:IdentifiedObject.name>DT2</cim:IdentifiedObject.name>
+	</cim:DayType>
+
+    <cim:DayType rdf:ID="DT3">
+		<cim:IdentifiedObject.aliasName>DT3</cim:IdentifiedObject.aliasName>
+		<cim:IdentifiedObject.mRID>DT3</cim:IdentifiedObject.mRID>
+		<cim:IdentifiedObject.name>DT3</cim:IdentifiedObject.name>
+	</cim:DayType>
+
+    <!--TAP CHANGER-->
+    <cim:TapChanger rdf:ID="TC1">
+		<cim:IdentifiedObject.aliasName>TC1</cim:IdentifiedObject.aliasName>
+		<cim:IdentifiedObject.mRID>TC1</cim:IdentifiedObject.mRID>
+		<cim:IdentifiedObject.name>TC1</cim:IdentifiedObject.name>
+	</cim:TapChanger>
+
+    <cim:TapChanger rdf:ID="TC2">
+		<cim:IdentifiedObject.aliasName>TC2</cim:IdentifiedObject.aliasName>
+		<cim:IdentifiedObject.mRID>TC2</cim:IdentifiedObject.mRID>
+		<cim:IdentifiedObject.name>TC2</cim:IdentifiedObject.name>
+	</cim:TapChanger>
+
+    <cim:TapChanger rdf:ID="TC3">
+		<cim:IdentifiedObject.aliasName>TC3</cim:IdentifiedObject.aliasName>
+		<cim:IdentifiedObject.mRID>TC3</cim:IdentifiedObject.mRID>
+		<cim:IdentifiedObject.name>TC3</cim:IdentifiedObject.name>
+	</cim:TapChanger>
+
+    <!--TAP SCHEDULE-->
+    <cim:TapSchedule rdf:ID="TS1">
+		<cim:TapSchedule.TapChanger rdf:resource="#TC1"/>
+		<cim:SeasonDayTypeSchedule.DayType rdf:resource="#DT1"/>
+		<cim:BasicIntervalSchedule.startTime>2025-12-11T10:45:30</cim:BasicIntervalSchedule.startTime>
+		<cim:BasicIntervalSchedule.value1Multiplier>m</cim:BasicIntervalSchedule.value1Multiplier>
+		<cim:BasicIntervalSchedule.value1Unit>A</cim:BasicIntervalSchedule.value1Unit>
+		<cim:BasicIntervalSchedule.value2Multiplier>k</cim:BasicIntervalSchedule.value2Multiplier>
+		<cim:BasicIntervalSchedule.value2Unit>W</cim:BasicIntervalSchedule.value2Unit>
+		<cim:IdentifiedObject.aliasName>TS1</cim:IdentifiedObject.aliasName>
+		<cim:IdentifiedObject.mRID>TS1</cim:IdentifiedObject.mRID>
+		<cim:IdentifiedObject.name>TS1</cim:IdentifiedObject.name>
+	</cim:TapSchedule>
+
+    <cim:TapSchedule rdf:ID="TS2">
+		<cim:TapSchedule.TapChanger rdf:resource="#TC2"/>
+		<cim:SeasonDayTypeSchedule.DayType rdf:resource="#DT2"/>
+		<cim:BasicIntervalSchedule.startTime>2025-12-12T10:45:30</cim:BasicIntervalSchedule.startTime>
+		<cim:BasicIntervalSchedule.value1Multiplier>k</cim:BasicIntervalSchedule.value1Multiplier>
+		<cim:BasicIntervalSchedule.value1Unit>W</cim:BasicIntervalSchedule.value1Unit>
+		<cim:BasicIntervalSchedule.value2Multiplier>m</cim:BasicIntervalSchedule.value2Multiplier>
+		<cim:BasicIntervalSchedule.value2Unit>A</cim:BasicIntervalSchedule.value2Unit>
+		<cim:IdentifiedObject.aliasName>TS2</cim:IdentifiedObject.aliasName>
+		<cim:IdentifiedObject.mRID>TS2</cim:IdentifiedObject.mRID>
+		<cim:IdentifiedObject.name>TS2</cim:IdentifiedObject.name>
+	</cim:TapSchedule>
+
+    <cim:TapSchedule rdf:ID="TS3">
+		<cim:TapSchedule.TapChanger rdf:resource="#TC3"/>
+		<cim:SeasonDayTypeSchedule.DayType rdf:resource="#DT3"/>
+		<cim:BasicIntervalSchedule.startTime>2025-12-13T10:45:30</cim:BasicIntervalSchedule.startTime>
+		<cim:BasicIntervalSchedule.value1Multiplier>M</cim:BasicIntervalSchedule.value1Multiplier>
+		<cim:BasicIntervalSchedule.value1Unit>Wh</cim:BasicIntervalSchedule.value1Unit>
+		<cim:BasicIntervalSchedule.value2Multiplier>c</cim:BasicIntervalSchedule.value2Multiplier>
+		<cim:BasicIntervalSchedule.value2Unit>degC</cim:BasicIntervalSchedule.value2Unit>
+		<cim:IdentifiedObject.aliasName>TS3</cim:IdentifiedObject.aliasName>
+		<cim:IdentifiedObject.mRID>TS3</cim:IdentifiedObject.mRID>
+		<cim:IdentifiedObject.name>TS3</cim:IdentifiedObject.name>
+	</cim:TapSchedule>
+
+    <!--REGULATION SCHEDULE-->
+    <cim:RegulationSchedule rdf:ID="RS1">
+		<cim:RegulationSchedule.RegulatingControl rdf:resource="#RC1"/>
+		<cim:SeasonDayTypeSchedule.DayType rdf:resource="#DT1"/>
+		<cim:BasicIntervalSchedule.startTime>2025-12-14T10:45:30</cim:BasicIntervalSchedule.startTime>
+		<cim:BasicIntervalSchedule.value1Multiplier>k</cim:BasicIntervalSchedule.value1Multiplier>
+		<cim:BasicIntervalSchedule.value1Unit>Hz</cim:BasicIntervalSchedule.value1Unit>
+		<cim:BasicIntervalSchedule.value2Multiplier>micro</cim:BasicIntervalSchedule.value2Multiplier>
+		<cim:BasicIntervalSchedule.value2Unit>J</cim:BasicIntervalSchedule.value2Unit>
+		<cim:IdentifiedObject.aliasName>RS1</cim:IdentifiedObject.aliasName>
+		<cim:IdentifiedObject.mRID>RS1</cim:IdentifiedObject.mRID>
+		<cim:IdentifiedObject.name>RS1</cim:IdentifiedObject.name>
+	</cim:RegulationSchedule>
+
+    <cim:RegulationSchedule rdf:ID="RS2">
+		<cim:RegulationSchedule.RegulatingControl rdf:resource="#RC2"/>
+		<cim:SeasonDayTypeSchedule.DayType rdf:resource="#DT2"/>
+		<cim:BasicIntervalSchedule.startTime>2025-12-15T10:45:30</cim:BasicIntervalSchedule.startTime>
+		<cim:BasicIntervalSchedule.value1Multiplier>M</cim:BasicIntervalSchedule.value1Multiplier>
+		<cim:BasicIntervalSchedule.value1Unit>Hz</cim:BasicIntervalSchedule.value1Unit>
+		<cim:BasicIntervalSchedule.value2Multiplier>none</cim:BasicIntervalSchedule.value2Multiplier>
+		<cim:BasicIntervalSchedule.value2Unit>J</cim:BasicIntervalSchedule.value2Unit>
+		<cim:IdentifiedObject.aliasName>RS2</cim:IdentifiedObject.aliasName>
+		<cim:IdentifiedObject.mRID>RS2</cim:IdentifiedObject.mRID>
+		<cim:IdentifiedObject.name>RS2</cim:IdentifiedObject.name>
+	</cim:RegulationSchedule>
+
+    <cim:RegulationSchedule rdf:ID="RS3">
+		<cim:RegulationSchedule.RegulatingControl rdf:resource="#RC3"/>
+		<cim:SeasonDayTypeSchedule.DayType rdf:resource="#DT3"/>
+		<cim:BasicIntervalSchedule.startTime>2025-12-15T12:45:15</cim:BasicIntervalSchedule.startTime>
+		<cim:BasicIntervalSchedule.value1Multiplier>none</cim:BasicIntervalSchedule.value1Multiplier>
+		<cim:BasicIntervalSchedule.value1Unit>Hz</cim:BasicIntervalSchedule.value1Unit>
+		<cim:BasicIntervalSchedule.value2Multiplier>k</cim:BasicIntervalSchedule.value2Multiplier>
+		<cim:BasicIntervalSchedule.value2Unit>J</cim:BasicIntervalSchedule.value2Unit>
+		<cim:IdentifiedObject.aliasName>RS3</cim:IdentifiedObject.aliasName>
+		<cim:IdentifiedObject.mRID>RS3</cim:IdentifiedObject.mRID>
+		<cim:IdentifiedObject.name>RS3</cim:IdentifiedObject.name>
+	</cim:RegulationSchedule>
+
+    <!--SWITCH-->
+    <cim:Switch rdf:ID="SW1">
+		<cim:Switch.normalOpen>False</cim:Switch.normalOpen>
+		<cim:Switch.retained>True</cim:Switch.retained>
+		<cim:Switch.switchOnCount>1</cim:Switch.switchOnCount>
+		<cim:Switch.switchOnDate>2025-12-12</cim:Switch.switchOnDate>
+		<cim:Equipment.aggregate>True</cim:Equipment.aggregate>
+		<cim:Equipment.normallyInService>False</cim:Equipment.normallyInService>
+		<cim:IdentifiedObject.aliasName>SW1</cim:IdentifiedObject.aliasName>
+		<cim:IdentifiedObject.mRID>SW1</cim:IdentifiedObject.mRID>
+		<cim:IdentifiedObject.name>SW1</cim:IdentifiedObject.name>
+	</cim:Switch>
+
+    <cim:Switch rdf:ID="SW2">
+		<cim:Switch.normalOpen>False</cim:Switch.normalOpen>
+		<cim:Switch.retained>True</cim:Switch.retained>
+		<cim:Switch.switchOnCount>2</cim:Switch.switchOnCount>
+		<cim:Switch.switchOnDate>2025-12-13</cim:Switch.switchOnDate>
+		<cim:Equipment.aggregate>True</cim:Equipment.aggregate>
+		<cim:Equipment.normallyInService>False</cim:Equipment.normallyInService>
+		<cim:IdentifiedObject.aliasName>SW2</cim:IdentifiedObject.aliasName>
+		<cim:IdentifiedObject.mRID>SW2</cim:IdentifiedObject.mRID>
+		<cim:IdentifiedObject.name>SW2</cim:IdentifiedObject.name>
+	</cim:Switch>
+
+    <cim:Switch rdf:ID="SW3">
+		<cim:Switch.normalOpen>True</cim:Switch.normalOpen>
+		<cim:Switch.retained>False</cim:Switch.retained>
+		<cim:Switch.switchOnCount>1</cim:Switch.switchOnCount>
+		<cim:Switch.switchOnDate>2025-12-14</cim:Switch.switchOnDate>
+		<cim:Equipment.aggregate>True</cim:Equipment.aggregate>
+		<cim:Equipment.normallyInService>False</cim:Equipment.normallyInService>
+		<cim:IdentifiedObject.aliasName>SW3</cim:IdentifiedObject.aliasName>
+		<cim:IdentifiedObject.mRID>SW3</cim:IdentifiedObject.mRID>
+		<cim:IdentifiedObject.name>SW3</cim:IdentifiedObject.name>
+	</cim:Switch>
+
+    <!--REGULAR TIME POINT-->
+    <cim:RegularTimePoint rdf:ID="RTP1">
+		<cim:RegularTimePoint.IntervalSchedule rdf:resource="#RS1"/>
+		<cim:RegularTimePoint.sequenceNumber>12</cim:RegularTimePoint.sequenceNumber>
+		<cim:RegularTimePoint.value1>12.2</cim:RegularTimePoint.value1>
+		<cim:RegularTimePoint.value2>14.2</cim:RegularTimePoint.value2>
+		<cim:IdentifiedObject.aliasName>RTP1</cim:IdentifiedObject.aliasName>
+		<cim:IdentifiedObject.mRID>RTP1</cim:IdentifiedObject.mRID>
+		<cim:IdentifiedObject.name>RTP1</cim:IdentifiedObject.name>
+	</cim:RegularTimePoint>
+
+    <cim:RegularTimePoint rdf:ID="RTP2">
+		<cim:RegularTimePoint.IntervalSchedule rdf:resource="#RS2"/>
+		<cim:RegularTimePoint.sequenceNumber>8</cim:RegularTimePoint.sequenceNumber>
+		<cim:RegularTimePoint.value1>8.9</cim:RegularTimePoint.value1>
+		<cim:RegularTimePoint.value2>9.8</cim:RegularTimePoint.value2>
+		<cim:IdentifiedObject.aliasName>RTP2</cim:IdentifiedObject.aliasName>
+		<cim:IdentifiedObject.mRID>RTP2</cim:IdentifiedObject.mRID>
+		<cim:IdentifiedObject.name>RTP2</cim:IdentifiedObject.name>
+	</cim:RegularTimePoint>
+
+    <cim:RegularTimePoint rdf:ID="RTP3">
+		<cim:RegularTimePoint.IntervalSchedule rdf:resource="#RS3"/>
+		<cim:RegularTimePoint.sequenceNumber>22</cim:RegularTimePoint.sequenceNumber>
+		<cim:RegularTimePoint.value1>24.4</cim:RegularTimePoint.value1>
+		<cim:RegularTimePoint.value2>22.2</cim:RegularTimePoint.value2>
+		<cim:IdentifiedObject.aliasName>RTP3</cim:IdentifiedObject.aliasName>
+		<cim:IdentifiedObject.mRID>RTP3</cim:IdentifiedObject.mRID>
+		<cim:IdentifiedObject.name>RTP3</cim:IdentifiedObject.name>
+	</cim:RegularTimePoint>
+
+
+</rdf:RDF>

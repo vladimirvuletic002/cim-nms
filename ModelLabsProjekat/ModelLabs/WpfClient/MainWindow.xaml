@@ -1,0 +1,158 @@
+﻿<Window x:Class="WpfClient.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WpfClient"
+        mc:Ignorable="d"
+        Title="GDA Client" Height="800" Width="470">
+    <Grid Margin="8">
+        <TabControl Name="MainTabControl" >
+            <TabItem Header="Get Values" Name="TabGetValues">
+                <Grid Margin="8">
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="*"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="3*"/>
+                    </Grid.RowDefinitions>
+
+                    <!-- GID Section -->
+                    <StackPanel Grid.Row="0" Orientation="Vertical" Margin="0,0,0,8">
+                        <TextBlock Text="Gid" FontWeight="Bold" />
+                        <ComboBox Name="ComboGids" Width="420" HorizontalAlignment="Left"
+                                  SelectionChanged="ComboGids_SelectionChanged"/>
+                    </StackPanel>
+
+                    <!-- Attributes label -->
+                    <TextBlock Grid.Row="1" Text="Atributes" FontWeight="Bold" Margin="0,8,0,4"/>
+
+                    <!-- Attributes checkboxes scroll area -->
+                    <Border Grid.Row="2" BorderBrush="Gray" BorderThickness="1" Padding="6" Margin="0,0,8,8">
+                        <ScrollViewer VerticalScrollBarVisibility="Auto">
+                            <StackPanel Name="StackAttributes" />
+                        </ScrollViewer>
+                    </Border>
+
+                    <!-- Buttons -->
+                    <StackPanel Grid.Row="3" Orientation="Horizontal" HorizontalAlignment="Left" Margin="0,8,0,8" >
+                        <Button Name="BtnGetValues" Content="Get Values" Width="120" Click="BtnGetValues_Click"/>
+                        <Button Name="BtnRefreshGids" Content="Refresh GIDs" Width="120" Margin="8,0,0,0" Click="BtnRefreshGids_Click"/>
+                    </StackPanel>
+
+                    <!-- Results -->
+                    <StackPanel Grid.Row="4" Orientation="Vertical">
+                        <TextBlock Text="Results" FontWeight="Bold" Margin="0,0,0,4"/>
+                        <TextBox Name="TxtResults" AcceptsReturn="True" TextWrapping="Wrap" VerticalScrollBarVisibility="Auto"
+                                 HorizontalScrollBarVisibility="Auto" Height="220" IsReadOnly="True"/>
+                    </StackPanel>
+                </Grid>
+            </TabItem>
+
+            <!-- Placeholders for other tabs -->
+            <TabItem Header="Get Extent Values" >
+                <Grid Margin="8">
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="*"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="3*"/>
+                    </Grid.RowDefinitions>
+
+                    <!-- Model Code Section -->
+                    <StackPanel Grid.Row="0" Orientation="Vertical" Margin="0,0,0,8">
+                        <TextBlock Text="Model Code" FontWeight="Bold" />
+                        <ComboBox Name="ComboModelCodes" Width="420" HorizontalAlignment="Left"
+              SelectionChanged="ComboModelCodes_SelectionChanged"/>
+                    </StackPanel>
+
+                    <!-- Properties label -->
+                    <TextBlock Grid.Row="1" Text="Properties" FontWeight="Bold" Margin="0,8,0,4"/>
+
+                    <!-- Properties checkboxes scroll area -->
+                    <Border Grid.Row="2" BorderBrush="Gray" BorderThickness="1" Padding="6" Margin="0,0,8,8">
+                        <ScrollViewer VerticalScrollBarVisibility="Auto">
+                            <StackPanel Name="StackProperties" />
+                        </ScrollViewer>
+                    </Border>
+
+                    <!-- Buttons -->
+                    <StackPanel Grid.Row="3" Orientation="Horizontal" HorizontalAlignment="Left" Margin="0,8,0,8" >
+                        <Button Name="BtnGetExtentValues" Content="Get Values" Width="120" Click="BtnGetExtentValues_Click"/>
+                        <Button Name="BtnRefreshCods" Content="Refresh GIDs" Width="120" Margin="8,0,0,0" Click="BtnRefreshCods_Click"/>
+                    </StackPanel>
+
+                    <!-- Results -->
+                    <StackPanel Grid.Row="4" Orientation="Vertical">
+                        <TextBlock Text="Results" FontWeight="Bold" Margin="0,0,0,4"/>
+                        <TextBox Name="TxtExtentResults" AcceptsReturn="True" TextWrapping="Wrap" VerticalScrollBarVisibility="Auto"
+             HorizontalScrollBarVisibility="Auto" Height="220" IsReadOnly="True"/>
+                    </StackPanel>
+
+                </Grid>
+            </TabItem>
+            <TabItem Header="Get Related Values">
+                <Grid Margin="8">
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto" />
+                        <RowDefinition Height="Auto" />
+                        <RowDefinition Height="Auto" />
+                        <RowDefinition Height="Auto" />
+                        <RowDefinition Height="Auto" />
+                        <RowDefinition Height="*" />
+                        <RowDefinition Height="Auto" />
+                        <RowDefinition Height="2*" />
+                    </Grid.RowDefinitions>
+
+                    <!-- GID Section -->
+                    <StackPanel Grid.Row="0" Orientation="Vertical" Margin="0,0,0,8">
+                        <TextBlock Text="Gid" FontWeight="Bold" />
+                        <ComboBox Name="ComboGidsRel" Width="420" HorizontalAlignment="Left"
+              SelectionChanged="ComboGidsRel_SelectionChanged"/>
+                    </StackPanel>
+
+                    <!-- Properties label -->
+                    <TextBlock Grid.Row="1" Text="Association" FontWeight="Bold" Margin="0,8,0,4"/>
+
+                    <!-- Property Selection -->
+                    <StackPanel Grid.Row="2" Orientation="Horizontal" HorizontalAlignment="Left" Margin="0,8,0,8" >
+                        <TextBlock Text="Property ID" FontWeight="Bold" Margin="30,0,10,10" />
+                        <ComboBox Name="ComboProps" Width="300" Margin="10,0,10,10" HorizontalAlignment="Right" SelectionChanged="ComboProps_SelectionChanged" />
+                    </StackPanel>
+
+                    <!-- Type Selection -->
+                    <StackPanel Grid.Row="3" Orientation="Horizontal" HorizontalAlignment="Left" Margin="0,8,0,8" >
+                        <TextBlock Text="Type" FontWeight="Bold" Margin="30,0,10,10" />
+                        <ComboBox Name="ComboTypes" Width="300" Margin="50,0,10,10" HorizontalAlignment="Right" SelectionChanged="ComboTypes_SelectionChanged"/>
+                    </StackPanel>
+
+                    <!-- Properties label -->
+                    <TextBlock Grid.Row="4" Text="Properties" FontWeight="Bold" Margin="0,8,0,4"/>
+
+                    <!-- Properties checkboxes scroll area -->
+                    <Border Grid.Row="5" BorderBrush="Gray" BorderThickness="1" Padding="6" Margin="0,0,8,8">
+                        <ScrollViewer VerticalScrollBarVisibility="Auto">
+                            <StackPanel Name="StackPropertiesRel" />
+                        </ScrollViewer>
+                    </Border>
+
+                    <!-- Buttons -->
+                    <StackPanel Grid.Row="6" Orientation="Horizontal" HorizontalAlignment="Left" Margin="0,8,0,8" >
+                        <Button Name="BtnGetRelatedtValues" Content="Get Related Values" Width="120" Click="BtnGetRelatedtValues_Click"/>
+                        <Button Name="BtnRefreshRel" Content="Refresh Related" Width="120" Margin="8,0,0,0" Click="BtnRefreshRel_Click"/>
+                    </StackPanel>
+
+                    <!-- Results -->
+                    <StackPanel Grid.Row="7" Orientation="Vertical">
+                        <TextBlock Text="Results" FontWeight="Bold" Margin="0,0,0,4"/>
+                        <TextBox Name="TxtRelatedResults" AcceptsReturn="True" TextWrapping="Wrap" VerticalScrollBarVisibility="Auto"
+HorizontalScrollBarVisibility="Auto" Height="220" IsReadOnly="True"/>
+                    </StackPanel>
+
+                </Grid>
+            </TabItem>
+        </TabControl>
+    </Grid>
+</Window>
